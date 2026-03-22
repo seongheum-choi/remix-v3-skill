@@ -1,5 +1,5 @@
 ---
-name: remix-v3
+name: remix3
 description: >
   Remix 3 development guide — Handle component model, fetch-router, middleware,
   Frames, navigation, animation, and project patterns. Use when building web
