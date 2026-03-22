@@ -1,12 +1,12 @@
-# Remix V3 Skill for Claude Code
+# Remix 3 Skill for Claude Code
 
-A [Claude Code](https://claude.ai/claude-code) skill that teaches Claude the [Remix V3](https://github.com/remix-run/remix) framework patterns.
+A [Claude Code](https://claude.ai/claude-code) skill that teaches Claude the [Remix 3](https://github.com/remix-run/remix) framework patterns.
 
-When active, Claude generates code following Remix V3 conventions instead of defaulting to React patterns.
+When active, Claude generates code following Remix 3 conventions instead of defaulting to React patterns.
 
-## What is Remix V3?
+## What is Remix 3?
 
-Remix V3 is a **completely new web framework** — NOT React Router v7. It replaces React with a Preact-fork-based Handle component model featuring:
+Remix 3 is a **completely new web framework** — NOT React Router v7. It replaces React with a Preact-fork-based Handle component model featuring:
 
 - **Two-phase components**: `(handle: Handle) => (props) => VNode` (setup runs once, render runs on every update)
 - **Explicit updates**: `handle.update()` instead of automatic re-renders
@@ -56,7 +56,7 @@ The skill triggers automatically when Claude detects a `remix@3` dependency. You
 
 ## Source
 
-Content derived from the [Remix V3 source code](https://github.com/remix-run/remix) and official documentation.
+Content derived from the [Remix 3 source code](https://github.com/remix-run/remix) and official documentation.
 
 ## License
 

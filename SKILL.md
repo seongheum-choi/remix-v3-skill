@@ -1,19 +1,19 @@
 ---
 name: remix-v3
 description: >
-  Remix V3 development guide — Handle component model, fetch-router, middleware,
+  Remix 3 development guide — Handle component model, fetch-router, middleware,
   Frames, navigation, animation, and project patterns. Use when building web
-  applications with Remix V3 (remix@3.x-alpha).
+  applications with Remix 3 (remix@3.x-alpha).
 ---
 
-# Remix V3 Development Guide
+# Remix 3 Development Guide
 
-> TRIGGER when: working in a project with `remix@3` dependency, or user asks about Remix V3 patterns.
+> TRIGGER when: working in a project with `remix@3` dependency, or user asks about Remix 3 patterns.
 > DO NOT TRIGGER when: working with React Router v7, Next.js, or other frameworks.
 
 ## 1. Core Rules
 
-- Remix V3 is NOT React. It uses a Preact-fork-based Handle component model.
+- Remix 3 is NOT React. It uses a Preact-fork-based Handle component model.
 - No React hooks (`useState`, `useEffect`, `useRef`, `useCallback`, `useMemo`)
 - Every component follows `(handle: Handle) => (props: Props) => VNode`
 - Explicit `handle.update()` required after state mutations (no automatic re-renders)
